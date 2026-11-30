@@ -417,6 +417,7 @@ flowchart LR
 | [Sculptor](https://imbue.com/sculptor/) | Параллельные агенты в контейнерах от Imbue | 🆓 |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | Фреймворк для своих мультиагентных систем | 🟢 🆓 |
 | [Claude Agent SDK](https://docs.claude.com/en/docs/agent-sdk/overview) | Движок Claude Code как библиотека для своих агентов | 🆓 |
+| [Agent Barn](https://github.com/aai-labs/agent-barn) | Открытая (Apache-2.0) панель управления ИИ-агентами: запускает Hermes, OpenClaw и другие среды в вашем Kubernetes через Helm и записывает каждый диалог, вызов инструмента, лог и расход | 🟢 🆓 |
 
 ## 📦 Песочницы для агентов
 
