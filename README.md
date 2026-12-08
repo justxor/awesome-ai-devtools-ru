@@ -462,6 +462,7 @@ flowchart LR
 |---|---|---|---|
 | [LiteLLM](https://github.com/BerriAI/litellm) | Шлюз | Один OpenAI-совместимый API для 100+ провайдеров, бюджеты, ключи | ⭐ 🟢 🆓 🏠 |
 | [OpenRouter](https://openrouter.ai) | Шлюз | Сотни моделей по одному ключу, есть бесплатные модели | 🆓 |
+| [RuAPI](https://ruapi.ai) | Шлюз | Один ключ и баланс для Claude, GPT, Gemini, DeepSeek и других моделей; OpenAI- и Anthropic-совместимые эндпоинты, работает с Claude Code |  |
 | [Portkey](https://github.com/Portkey-AI/gateway) | Шлюз | AI-шлюз с fallback, кэшем и guardrails | 🟢 🆓 |
 | [Langfuse](https://github.com/langfuse/langfuse) | Наблюдаемость | Трейсинг, промпты, оценки; можно self-hosted | ⭐ 🟢 🆓 |
 | [Arize Phoenix](https://github.com/Arize-ai/phoenix) | Наблюдаемость | Трейсинг и оценка LLM на OpenTelemetry | 🟢 🆓 |
