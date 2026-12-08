@@ -400,6 +400,7 @@ flowchart LR
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Управление браузером | 🟢 🆓 |
 | [Serena](https://github.com/oraios/serena) | Семантическая навигация и правка кода через LSP | 🟢 🆓 |
 | [Supabase MCP](https://github.com/supabase/mcp) | Работа с БД и проектами Supabase | 🟢 🆓 |
+| [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | Выпуск виртуальных Visa/Mastercard (Apple/Google Pay), travel eSIM и ~20K подарочных карт за USDT из ИИ-агента | 🟢 🆓 |
 | [Smithery](https://smithery.ai) | Каталог и хостинг MCP-серверов | 🆓 |
 | [Glama MCP](https://glama.ai/mcp/servers) | Каталог MCP-серверов с поиском | 🆓 |
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Огромный awesome-список серверов | 🟢 🆓 |
