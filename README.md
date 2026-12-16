@@ -337,6 +337,7 @@ flowchart LR
 |---|---|---|
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Даёт агенту управлять браузером: проверка UI, e2e-сценарии | ⭐ 🟢 🆓 🔌 |
 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Агент видит консоль, сеть и производительность Chrome | 🟢 🆓 🔌 |
+| [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) | Позволяет ИИ-агенту через MCP сравнивать интерфейс для разных ролей в отдельных профилях Chromium | 🟢 🆓 🔌 |
 | [Qodo](https://www.qodo.ai) | Генерация юнит-тестов и проверка покрытия | 🆓 |
 | [Keploy](https://github.com/keploy/keploy) | Тесты и моки из реального трафика API | 🟢 🆓 |
 | [Diffblue Cover](https://www.diffblue.com) | Автоматические юнит-тесты для Java | 🆓 |
