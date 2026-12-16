@@ -427,6 +427,7 @@ flowchart LR
 | [container-use](https://github.com/dagger/container-use) | Каждому агенту свой контейнер и git-ветка | 🟢 🆓 🔌 |
 | [Modal](https://modal.com) | Serverless GPU/CPU и песочницы | 🆓 |
 | [Vercel Sandbox](https://vercel.com/docs/vercel-sandbox) | Изолированные микро-VM для недоверенного кода | 🆓 |
+| [TestMu Embody](https://www.testmuai.com/embody/) | Агент арендует поминутно через MCP реальные машины: macOS с Xcode, iOS Simulator, Linux-десктоп, Android-эмулятор, реальные Android-телефоны и iPhone | 🆓 🔌 |
 
 ## 📚 Контекст для агентов
 
