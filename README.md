@@ -341,6 +341,7 @@ flowchart LR
 | [Keploy](https://github.com/keploy/keploy) | Тесты и моки из реального трафика API | 🟢 🆓 |
 | [Diffblue Cover](https://www.diffblue.com) | Автоматические юнит-тесты для Java | 🆓 |
 | [Meticulous](https://www.meticulous.ai) | Визуальные регрессионные тесты без написания кода | — |
+| [agentest](https://github.com/srpadmanabhuni/agentest) | pytest-плагин и CLI, который по записанным OpenTelemetry-трейсам офлайн и детерминированно проверяет, что ИИ-агент сделал на самом деле, без LLM-судьи | 🟢 🆓 |
 | [Octomind](https://octomind.dev) | Генерация и поддержка e2e-тестов на Playwright | 🆓 |
 | [Momentic](https://momentic.ai) | E2E-тесты на естественном языке | — |
 | [QA Wolf](https://www.qawolf.com) | E2E-покрытие «под ключ» с ИИ | — |
