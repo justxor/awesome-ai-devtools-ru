@@ -403,6 +403,7 @@ flowchart LR
 | [Smithery](https://smithery.ai) | Каталог и хостинг MCP-серверов | 🆓 |
 | [Glama MCP](https://glama.ai/mcp/servers) | Каталог MCP-серверов с поиском | 🆓 |
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Огромный awesome-список серверов | 🟢 🆓 |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 ## 🐝 Параллельные агенты и оркестрация
 
