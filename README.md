@@ -463,6 +463,7 @@ flowchart LR
 | [LiteLLM](https://github.com/BerriAI/litellm) | Шлюз | Один OpenAI-совместимый API для 100+ провайдеров, бюджеты, ключи | ⭐ 🟢 🆓 🏠 |
 | [OpenRouter](https://openrouter.ai) | Шлюз | Сотни моделей по одному ключу, есть бесплатные модели | 🆓 |
 | [Portkey](https://github.com/Portkey-AI/gateway) | Шлюз | AI-шлюз с fallback, кэшем и guardrails | 🟢 🆓 |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | Шлюз | Самостоятельно размещаемый AI API-шлюз на Go (Kratos) и React под лицензией MIT: совместимость с OpenAI и Anthropic и преобразование между протоколами, пул ключей с автоматическим переключением при сбое, лимиты RPM/TPM и предоплаченный учёт использования. | 🟢 |
 | [Langfuse](https://github.com/langfuse/langfuse) | Наблюдаемость | Трейсинг, промпты, оценки; можно self-hosted | ⭐ 🟢 🆓 |
 | [Arize Phoenix](https://github.com/Arize-ai/phoenix) | Наблюдаемость | Трейсинг и оценка LLM на OpenTelemetry | 🟢 🆓 |
 | [OpenLLMetry](https://github.com/traceloop/openllmetry) | Наблюдаемость | OpenTelemetry-инструментация для LLM | 🟢 🆓 |
