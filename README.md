@@ -315,6 +315,7 @@ flowchart LR
 | [Onlook](https://github.com/onlook-dev/onlook) | Открытый «Cursor для дизайнеров»: визуальное редактирование React | 🟢 🆓 |
 | [screenshot-to-code](https://github.com/abi/screenshot-to-code) | Скриншот → HTML/Tailwind/React | 🟢 🆓 🔑 |
 | [Uizard](https://uizard.io) | Макеты из эскизов и текста | 🆓 |
+| [HtmlDrag](https://htmldrag.com/ru/) | Браузерный визуальный редактор существующих и сгенерированных ИИ HTML-страниц с точечной ИИ-правкой и набором веб- и email-утилит | 🆓 |
 
 ## 👀 Код-ревью
 
