@@ -403,6 +403,7 @@ flowchart LR
 | [Smithery](https://smithery.ai) | Каталог и хостинг MCP-серверов | 🆓 |
 | [Glama MCP](https://glama.ai/mcp/servers) | Каталог MCP-серверов с поиском | 🆓 |
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Огромный awesome-список серверов | 🟢 🆓 |
+| [Весело MCP](https://veselo.ai/docs/mcp) | Удалённый Streamable HTTP MCP-сервер (OAuth 2.1) и единый OpenAI/Anthropic API к 205 ИИ-моделям в рублях без VPN + CLI `npx veselo-ai` | 🆓 |
 
 ## 🐝 Параллельные агенты и оркестрация
 
