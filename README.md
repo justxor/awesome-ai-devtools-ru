@@ -471,6 +471,7 @@ flowchart LR
 | [promptfoo](https://github.com/promptfoo/promptfoo) | Оценка | Тесты промптов, сравнение моделей, red teaming в CI | ⭐ 🟢 🆓 🏠 |
 | [Braintrust](https://www.braintrust.dev) | Оценка | Evals, эксперименты, мониторинг | 🆓 |
 | [DeepEval](https://github.com/confident-ai/deepeval) | Оценка | «Pytest для LLM» | 🟢 🆓 🏠 |
+| [NeoMundi для OpenTelemetry](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/otel) | Оценка | Обработчик Python связывает измерения ответов языковой модели с исходной трассировкой через идентификатор запроса. | 🟢 🔑 |
 
 ## 💸 Учёт токенов и расходов
 
