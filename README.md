@@ -619,6 +619,7 @@ flowchart LR
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | MCP-серверы |
 | [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | Примеры LLM-приложений и агентов |
 | [DeepSeek локально — гайд на русском](https://github.com/justxor/deepseek-local-guide-ru) | Как запустить DeepSeek на своём ПК, Mac и сервере |
+| [AI Webcatalog](https://ai-webcatalog.space/ru) | Русскоязычный каталог нейросетей и ИИ-сервисов с проверенными тарифами, способами оплаты, фильтрами по платформам и аналогами |
 
 ---
 
