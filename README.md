@@ -417,6 +417,7 @@ flowchart LR
 | [Sculptor](https://imbue.com/sculptor/) | Параллельные агенты в контейнерах от Imbue | 🆓 |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | Фреймворк для своих мультиагентных систем | 🟢 🆓 |
 | [Claude Agent SDK](https://docs.claude.com/en/docs/agent-sdk/overview) | Движок Claude Code как библиотека для своих агентов | 🆓 |
+| [Alook](https://alook.ai/multiplayer-ai) | Alook (alook.ai): open-source multiplayer AI team chat для команд, клиентов и локальных агентов (Claude Code, Codex, OpenCode в одной комнате) | 🟢 🆓 |
 
 ## 📦 Песочницы для агентов
 
