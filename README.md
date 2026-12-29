@@ -356,6 +356,7 @@ flowchart LR
 | [Corgea](https://corgea.com) | Исправление уязвимостей с помощью ИИ | — |
 | [Pixee](https://www.pixee.ai) | Автоматические PR с исправлениями безопасности | 🆓 |
 | [garak](https://github.com/NVIDIA/garak) | Сканер уязвимостей самих LLM (джейлбрейки, инъекции) | 🟢 🆓 |
+| [RemMap](https://github.com/remmapai/remmap) | Находит конфигурации ИИ-агентов, MCP и skills и проверяет их офлайн вместе с CI-workflow и файлами инфраструктуры | 🟢 🔌 |
 
 ## 🧠 Понимание кодовой базы и документация
 
