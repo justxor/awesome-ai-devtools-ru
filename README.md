@@ -211,6 +211,7 @@ flowchart LR
 | Инструмент | Описание | IDE | Метки |
 |---|---|---|---|
 | [GitHub Copilot](https://github.com/features/copilot) | Автодополнение, чат, агент, ревью PR; модели нескольких вендоров | VS Code, JetBrains, Visual Studio, Xcode, Vim | ⭐ 🆓 🔌 |
+| [Artificial Persona Local](https://github.com/Artificial-Persona/artificial-persona-local) | Open-source (MIT) локальный MCP-сервер для общих `AGENTS.md`, `SKILL.md` навыков, файлов и заметок между Claude Code, Cursor, VS Code и Codex. | MCP | MIT |
 | [Cline](https://github.com/cline/cline) | Открытый автономный агент: читает и правит файлы, запускает команды, спрашивает разрешение | VS Code, JetBrains, CLI | ⭐ 🟢 🆓 🏠 🔑 🔌 |
 | [Kilo Code](https://github.com/Kilo-Org/kilocode) | Открытый агент с режимами (архитектор, код, отладка), сотни моделей | VS Code, JetBrains, CLI | 🟢 🆓 🏠 🔑 🔌 |
 | [Continue](https://github.com/continuedev/continue) | Открытый ассистент: чат, автодополнение, правки и проверки в CI | VS Code, JetBrains | 🟢 🆓 🏠 🔑 🔌 |
