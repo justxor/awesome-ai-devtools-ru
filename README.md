@@ -253,6 +253,8 @@ flowchart LR
 | [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | Princeton / Stanford | Минималистичный агент (~100 строк), отлично подходит для изучения | 🟢 🆓 🏠 🔑 |
 | [Muse Code](https://developer.meta.com/ai/products/muse-code/) | Meta | Агент для моделей Muse с мультиагентными сценариями (бета 2026) | — |
 
+| [superblood](https://github.com/yanstd888/superblood) | Yan (@yanstd888) | Открытый harness для coding-агента на Blood: учёт квот и RPM, fallback при 429, scope-lock задачи, редактирование секретов и управление через Telegram; pre-alpha, не для настоящих ключей | 🟢 🆓 🔑 |  
+
 ## 🔧 CLI-утилиты
 
 | Инструмент | Описание | Метки |
